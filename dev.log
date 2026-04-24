@@ -1,0 +1,96 @@
+
+> beauty-lawyer-site@0.1.0 dev
+> next dev -p 3230 --port 3230
+
+   ▲ Next.js 15.1.3
+   - Local:        http://localhost:3230
+   - Network:      http://172.18.0.1:3230
+
+ ✓ Starting...
+ ✓ Ready in 3.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.4s (641 modules)
+ GET / 200 in 3824ms
+ GET / 200 in 66ms
+ ✓ Compiled in 581ms (641 modules)
+ ✓ Compiled in 461ms (641 modules)
+ GET / 200 in 155ms
+ GET / 200 in 41ms
+ ✓ Compiled in 535ms (641 modules)
+ GET / 200 in 115ms
+ GET / 200 in 92ms
+ ✓ Compiled in 465ms (641 modules)
+ GET / 200 in 108ms
+ GET / 200 in 20ms
+ ✓ Compiled in 460ms (641 modules)
+ GET / 200 in 127ms
+ GET / 200 in 25ms
+ ✓ Compiled in 413ms (641 modules)
+ GET / 200 in 98ms
+ GET / 200 in 19ms
+ ✓ Compiled in 370ms (641 modules)
+ GET / 200 in 88ms
+ GET / 200 in 20ms
+ GET / 200 in 84ms
+ GET / 200 in 37ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 702ms (645 modules)
+ GET /_next/static/css/app/layout.css?v=1776953310220 404 in 836ms
+ GET /_next/static/chunks/webpack.js?v=1776953310220 404 in 825ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 821ms
+ GET /_next/static/chunks/main-app.js?v=1776953310220 404 in 824ms
+ GET /_next/static/chunks/app/page.js 404 in 820ms
+ ⨯ Error: Cannot find module './368.js'
+Require stack:
+- C:\Users\interact1ve\Documents\beauty-lawyer-site\.next\server\webpack-runtime.js
+- C:\Users\interact1ve\Documents\beauty-lawyer-site\.next\server\app\_not-found\page.js
+- C:\Users\interact1ve\Documents\beauty-lawyer-site\node_modules\next\dist\server\require.js
+- C:\Users\interact1ve\Documents\beauty-lawyer-site\node_modules\next\dist\server\load-components.js
+- C:\Users\interact1ve\Documents\beauty-lawyer-site\node_modules\next\dist\build\utils.js
+- C:\Users\interact1ve\Documents\beauty-lawyer-site\node_modules\next\dist\build\swc\options.js
+- C:\Users\interact1ve\Documents\beauty-lawyer-site\node_modules\next\dist\build\swc\index.js
+- C:\Users\interact1ve\Documents\beauty-lawyer-site\node_modules\next\dist\build\analysis\parse-module.js
+- C:\Users\interact1ve\Documents\beauty-lawyer-site\node_modules\next\dist\build\analysis\get-page-static-info.js
+- C:\Users\interact1ve\Documents\beauty-lawyer-site\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\interact1ve\Documents\beauty-lawyer-site\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\interact1ve\Documents\beauty-lawyer-site\node_modules\next\dist\server\lib\start-server.js
+    at __webpack_require__.f.require (C:\Users\interact1ve\Documents\beauty-lawyer-site\.next\server\webpack-runtime.js:198:28)
+    at <unknown> (C:\Users\interact1ve\Documents\beauty-lawyer-site\.next\server\webpack-runtime.js:111:40)
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (C:\Users\interact1ve\Documents\beauty-lawyer-site\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (C:\Users\interact1ve\Documents\beauty-lawyer-site\.next\server\webpack-runtime.js:162:22)
+    at <unknown> (C:\Users\interact1ve\Documents\beauty-lawyer-site\.next\server\app\page.js:1:54341)
+    at Object.<anonymous> (C:\Users\interact1ve\Documents\beauty-lawyer-site\.next\server\app\page.js:1:54382) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/'
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1357ms (873 modules)
+ GET / 500 in 1925ms
+[Error: ENOENT: no such file or directory, stat 'C:\Users\interact1ve\Documents\beauty-lawyer-site\.next\cache\webpack\server-development\6.pack.gz'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: 'C:\\Users\\interact1ve\\Documents\\beauty-lawyer-site\\.next\\cache\\webpack\\server-development\\6.pack.gz'
+}
+ ⨯ unhandledRejection: [Error: ENOENT: no such file or directory, stat 'C:\Users\interact1ve\Documents\beauty-lawyer-site\.next\cache\webpack\server-development\6.pack.gz'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: 'C:\\Users\\interact1ve\\Documents\\beauty-lawyer-site\\.next\\cache\\webpack\\server-development\\6.pack.gz'
+}
+ ⨯ unhandledRejection:  [Error: ENOENT: no such file or directory, stat 'C:\Users\interact1ve\Documents\beauty-lawyer-site\.next\cache\webpack\server-development\6.pack.gz'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'stat',
+  path: 'C:\\Users\\interact1ve\\Documents\\beauty-lawyer-site\\.next\\cache\\webpack\\server-development\\6.pack.gz'
+}
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, stat 'C:\Users\interact1ve\Documents\beauty-lawyer-site\.next\cache\webpack\server-development\6.pack.gz'
+[?25h
+npm notice
+npm notice New minor version of npm available! 11.6.2 -> 11.13.0
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.13.0
+npm notice To update run: npm install -g npm@11.13.0
+npm notice
